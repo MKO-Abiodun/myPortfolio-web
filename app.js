@@ -1,3 +1,6 @@
+prompt("Welcome sir/Ma'am \n Kindly help us understand while you are visiting this page. \n Enter your reason in the box below. Thank you"
+    );
+
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
